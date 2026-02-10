@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vallabhu Siva Naga Ganesh | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#020617;
+  --primary:#6366f1;
+  --text:#f8fafc;
+  --muted:#a1acc3;
+  --border:#334155; /* lighter border */
+}
+.contact-info p {
+  font-size: 1.15rem;
+  color: var(--text);
+  margin: 4px 0;        /* 🔹 reduced spacing */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Icons */
+.contact-info i {
+  font-size: 1.15rem;
+  color: var(--primary);
+}
+
+/* Links (phone & email) */
+.contact-info a {
+  color: var(--text);              /* WHITE */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover color change for phone & email */
+.contact-info a:hover {
+  color: var(--primary);           /* Highlight on hover */
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--bg);color:var(--text)}
+
+section{padding:90px 10%}
+h1,h2{text-align:center}
+h2{font-size:2.4rem;margin-bottom:35px}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:radial-gradient(circle at top,#1e1b4b,var(--bg));
+}
+
+.hero h1{
+  font-size:4.2rem;
+  font-weight:700;
+  color:#fff;
+}
+
+.hero p{
+  margin-top:22px;
+  font-size:1.2rem; /* reduced */
+  max-width:880px;
+  margin-inline:auto;
+  color:var(--muted);
+}
+
+/* PROFILE BOXES */
+.profile-links{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  gap:28px;
+  flex-wrap:wrap;
+}
+
+.profile-box{
+  padding:16px 28px;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:var(--card);
+  font-size:1.1rem;
+  transition:.3s;
+}
+
+.profile-box a{
+  color:var(--text);
+  text-decoration:none;
+}
+
+.profile-box:hover{
+  transform:translateY(-4px);
+  border-color:var(--primary);
+}
+
+/* ABOUT */
+.about p{
+  max-width:880px;
+  margin:auto;
+  text-align:center;
+  font-size:1.05rem;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+/* SKILLS */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.skill{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:40px 25px;
+  text-align:center;
+}
+
+.skill i{
+  font-size:2.6rem;
+  margin-bottom:14px;
+  color:var(--primary);
+}
+
+.skill h3{margin-bottom:8px}
+.skill p{font-size:.95rem;color:var(--muted)}
+
+/* PROJECTS */
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.project{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:35px;
+}
+
+.project h3 a{
+  color:var(--primary);
+  text-decoration:none;
+}
+
+.project p{
+  color:var(--muted);
+  margin-top:12px;
+  line-height:1.7;
+}
+
+/* EDUCATION */
+.education-grid{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  gap:25px;
+}
+
+.edu-box{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:30px;
+}
+
+.edu-box h3{color:var(--primary)}
+.edu-box p{color:var(--muted);margin-top:6px}
+
+/* EXPERIENCE */
+.timeline{
+  max-width:900px;
+  margin:auto;
+}
+
+.timeline-item{
+  border-left:3px solid var(--primary);
+  padding-left:25px;
+  margin-bottom:30px;
+}
+
+.timeline-item p{color:var(--muted);margin-top:6px}
+
+/* CONTACT */
+.contact-box{text-align:center}
+
+.contact-info{
+  font-size:1.15rem;
+  line-height:2.4;
+  color:var(--muted);
+}
+
+.contact-info a{color:var(--text);text-decoration:none}
+
+.contact-profiles{
+  margin-top:35px;
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+
+/* FOOTER */
+footer{
+  padding:25px;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid var(--border);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{font-size:2.6rem}
+  .skills-grid{grid-template-columns:1fr}
+  section{padding:70px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section class="hero">
+  <div>
+    <h1>Vallabhu Siva Naga Ganesh</h1>
+    <p>
+      Computer Science Engineering student with strong skills in Python, Java,
+      Machine Learning, and Web Development, focused on building efficient and
+      scalable software solutions.
+    </p>
+
+    <div class="profile-links">
+      <div class="profile-box">
+        <a href="https://www.linkedin.com/in/ganesh-vallabhu-776315298" target="_blank">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      <div class="profile-box">
+        <a href="https://github.com/ganesh-vallabhu" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science Engineering student with hands-on experience in
+    machine learning and web development. I focus on writing clean, maintainable
+    code and delivering practical solutions that address real-world challenges.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill"><i class="fab fa-python"></i><h3>Python</h3><p>Programming, automation, ML foundations</p></div>
+    <div class="skill"><i class="fab fa-java"></i><h3>Java</h3><p>Object-oriented programming, problem solving</p></div>
+    <div class="skill"><i class="fas fa-brain"></i><h3>Machine Learning</h3><p>Classification, regression, prediction</p></div>
+    <div class="skill"><i class="fas fa-code"></i><h3>Web Development</h3><p>HTML, CSS, JavaScript, responsive design</p></div>
+    <div class="skill"><i class="fas fa-database"></i><h3>SQL</h3><p>Database design, queries, optimization</p></div>
+    <div class="skill"><i class="fas fa-cloud"></i><h3>AWS</h3><p>Cloud fundamentals, deployment basics</p></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project">
+      <h3><a href="https://github.com/ganesh-vallabhu/Heart-Disease-Prediction" target="_blank">Heart Disease Prediction</a></h3>
+      <p>
+        Built a machine learning model using medical datasets to predict the
+        likelihood of heart disease, supporting early diagnosis and data-driven
+        healthcare decisions.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3><a href="https://github.com/ganesh-vallabhu/Diamond-Price-Prediction-Using-ml" target="_blank">Diamond Price Prediction</a></h3>
+      <p>
+        Developed a predictive analytics solution that estimates diamond prices
+        based on carat, cut, color, and clarity using regression techniques.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3><a href="https://github.com/ganesh-vallabhu/Trivia-Buzz" target="_blank">Online Quiz Website</a></h3>
+      <p>
+        Designed and implemented a responsive quiz platform with authentication,
+        score tracking, and leaderboard functionality.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section>
+  <h2>Education</h2>
+  <div class="education-grid">
+    <div class="edu-box">
+      <h3>B.Tech – Computer Science Engineering (2022 – 2026)</h3>
+      <p>SRKR Engineering College, Bhimavaram</p>
+      <p><strong>CGPA:</strong> 8.9 / 10</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>Intermediate – M.P.C (2020 – 2022)</h3>
+      <p>Vagdevi Junior College, Bantumilli</p>
+      <p><strong>Percentage:</strong> 94 / 100</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>S.S.C (2020)</h3>
+      <p>Z.P.H.S, Chorampudi</p>
+      <p><strong>GPA:</strong> 9.7 / 10</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>AI-ML-DS Intern – IIDT Blackbucks</h3>
+      <p>
+Worked on real-world datasets involving data preprocessing, feature engineering,
+and machine learning model development. Gained hands-on experience in building,
+evaluating, and optimizing predictive models to solve practical business problems.
+</p>
+
+    </div>
+    <div class="timeline-item">
+      <h3>Frontend Developer Intern – Aroma Brand Solutions</h3>
+      <p>
+Designed and developed responsive user interfaces using modern frontend
+technologies. Collaborated with designers and backend teams to enhance user
+experience, improve performance, and deliver production-ready web applications.
+</p>
+
+    </div>
+    <div class="timeline-item">
+      <h3>Generative AI Intern – EduSkills</h3>
+      <p>
+Explored generative AI concepts and implemented models for text and image-based
+applications. Gained practical exposure to prompt engineering, model workflows,
+and real-world use cases of generative AI technologies.
+</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact</h2>
+<div class="contact-box">
+  <div class="contact-info">
+    <p>
+      <i class="fas fa-phone"></i>
+      <a href="tel:+918688701785">+91 86887 01785</a>
+    </p>
+
+    <p>
+      <i class="fas fa-envelope"></i>
+      <a href="mailto:vallabhuganesh77@gmail.com">vallabhuganesh77@gmail.com</a>
+    </p>
+
+    <p>
+      <i class="fas fa-location-dot"></i>
+      Andhra Pradesh, India
+    </p>
+  </div>
+</div>
+
+    <div class="contact-profiles profile-links">
+      <div class="profile-box">
+        <a href="https://www.linkedin.com/in/ganesh-vallabhu-776315298" target="_blank">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      <div class="profile-box">
+        <a href="https://github.com/ganesh-vallabhu" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Vallabhu Siva Naga Ganesh. All rights reserved.
+</footer>
+
+</body>
+</html>
